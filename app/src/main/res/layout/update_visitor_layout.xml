@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_margin="@dimen/dimen_16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/visitor_status"
+            android:textColor="@color/button_dark"
+            android:textSize="@dimen/dimen_18sp" />
+
+        <Spinner
+            android:id="@+id/update_status_Spinner"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="6.5"
+            android:background="@drawable/border"
+            android:elevation="@dimen/dimen_8dp"
+            android:minHeight="48dp"
+            android:paddingVertical="@dimen/dimen_4dp"
+            android:textColor="@color/button_dark"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/dimen_8dp"
+        android:gravity="center">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_update_visitor_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/button_dark"
+            android:text="@string/update"
+            android:layout_margin="@dimen/dimen_8dp"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dimen_16sp"
+            app:cornerRadius="@dimen/dimen_8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dimen_8dp"
+            android:backgroundTint="@color/button_dark"
+            android:text="@string/close"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dimen_16sp"
+            app:cornerRadius="@dimen/dimen_8dp" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

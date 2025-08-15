@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardview_amenity"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/dimen_8dp"
+    app:cardBackgroundColor="@color/amenity_cardview"
+    app:cardCornerRadius="@dimen/dimen_16dp"
+    app:cardUseCompatPadding="true"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/dimen_8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="10">
+
+            <TextView
+                android:id="@+id/amenity_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/dimen_8dp"
+                android:layout_weight="7"
+                android:text="@string/amenity_name"
+                android:textColor="@color/button_dark"
+                android:textSize="@dimen/dimen_24sp"
+                android:textStyle="normal" />
+
+            <TextView
+                android:id="@+id/amenity_state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/dimen_8dp"
+                android:layout_weight="3"
+                android:gravity="right"
+                android:text="@string/amenity_state"
+                android:textColor="@color/button_dark"
+                android:textSize="@dimen/dimen_16sp"
+                android:textStyle="normal"
+                tools:ignore="RtlHardcoded" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/amenity_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dimen_8dp"
+            android:layout_marginVertical="@dimen/dimen_4dp"
+            android:text="@string/amenity_price"
+            android:textColor="@color/button_dark"
+            android:textSize="@dimen/dimen_16sp"
+            android:textStyle="normal" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

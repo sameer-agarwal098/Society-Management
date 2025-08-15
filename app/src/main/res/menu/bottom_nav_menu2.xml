@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/visitors"
+        android:title="@string/visitors"
+        android:icon="@drawable/visitor"/>
+    <item
+        android:id="@+id/add_visitors"
+        android:title="@string/add_visitors"
+        android:icon="@drawable/add_visitor"/>
+
+</menu>

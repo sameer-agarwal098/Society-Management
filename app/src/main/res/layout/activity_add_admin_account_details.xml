@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_bg"
+    android:padding="20dp"
+    android:fillViewport="true"
+    android:gravity="center_horizontal"
+    tools:context=".AddAdminAccountDetailsActivity">
+
+    <LinearLayout
+        android:id="@+id/add_visitor_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:text="Add Your Profile Details"
+            android:textSize="26sp"
+            android:layout_marginTop="50dp"
+            android:textColor="@color/button_dark"
+            android:textStyle="bold"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:ignore="HardcodedText" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:text="Tell us your full name"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/et_name"
+                android:textSize="18sp"
+                android:textColorHint="#9E9E9E"
+                android:textColor="@color/black"
+                android:hint="Ex. Rohit Sharma"
+                android:elevation="8dp"
+                android:inputType="text"
+                android:paddingStart="8dp"
+                android:paddingVertical="12dp"
+                android:background="@drawable/border"
+                tools:ignore="HardcodedText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name" />
+
+        </LinearLayout>
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <TextView-->
+<!--                android:text="Select your society"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                tools:ignore="HardcodedText" />-->
+
+<!--            <Spinner-->
+<!--                android:id="@+id/societySelectorSpinner"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="6.5"-->
+<!--                android:background="@drawable/border"-->
+<!--                android:elevation="8dp"-->
+<!--                android:minHeight="48dp"-->
+<!--                android:paddingVertical="5dp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textStyle="bold" />-->
+
+<!--        </LinearLayout>-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <TextView-->
+<!--                android:text="Block Number"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                tools:ignore="HardcodedText" />-->
+
+<!--            <EditText-->
+<!--                android:id="@+id/et_block_no"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textColorHint="#9E9E9E"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:hint="A"-->
+<!--                android:inputType="text"-->
+<!--                android:elevation="8dp"-->
+<!--                tools:ignore="HardcodedText"-->
+<!--                android:paddingVertical="12dp"-->
+<!--                android:paddingStart="5dp"-->
+<!--                android:background="@drawable/border"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:autofillHints="name" />-->
+
+<!--        </LinearLayout>-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <TextView-->
+<!--                android:text="Flat Number"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                tools:ignore="HardcodedText" />-->
+
+<!--            <EditText-->
+<!--                android:id="@+id/et_flat_no"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textColorHint="#9E9E9E"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:hint="102"-->
+<!--                android:elevation="8dp"-->
+<!--                android:inputType="text"-->
+<!--                android:paddingVertical="12dp"-->
+<!--                android:paddingStart="5dp"-->
+<!--                android:background="@drawable/border"-->
+<!--                tools:ignore="HardcodedText"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:autofillHints="name" />-->
+
+<!--        </LinearLayout>-->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_addProfileDetail"
+            android:text="Add Profile Detail"
+            android:layout_marginTop="50dp"
+            android:backgroundTint="@color/button_dark"
+            android:textSize="24sp"
+            android:textColor="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cornerRadius="8dp"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_bg"
+    android:padding="10dp"
+    tools:context=".PaymentAndServicesFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dimen_8dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/dimen_8dp"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:text="@string/payment_and_services"
+                android:textColor="@color/button_dark"
+                android:textSize="@dimen/dimen_24sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/payer_name"
+                    android:textColor="@color/button_dark"
+                    android:textSize="@dimen/dimen_18sp" />
+
+                <Spinner
+                    android:id="@+id/payer_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="6.5"
+                    android:background="@drawable/border"
+                    android:elevation="8dp"
+                    android:minHeight="48dp"
+                    android:paddingVertical="5dp"
+                    android:textColor="@color/black"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/payer_address"
+                    android:textColor="@color/button_dark"
+                    android:textSize="@dimen/dimen_18sp" />
+
+                <EditText
+                    android:id="@+id/payer_flat_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/border"
+                    android:elevation="@dimen/dimen_8dp"
+                    android:hint="Flat No"
+                    android:inputType="text"
+                    android:paddingVertical="@dimen/dimen_12dp"
+                    android:paddingStart="15dp"
+                    android:textColor="@color/black"
+                    android:textColorHint="#757575"
+                    android:textSize="@dimen/dimen_18sp"
+                    app:paddingStart="@dimen/dimen_8dp" />
+
+                <EditText
+                    android:id="@+id/payer_block_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dimen_16dp"
+                    android:background="@drawable/border"
+                    android:elevation="@dimen/dimen_8dp"
+                    android:hint="Block No"
+                    android:inputType="text"
+                    android:paddingVertical="@dimen/dimen_12dp"
+                    android:paddingStart="15dp"
+                    android:textColor="@color/black"
+                    android:textColorHint="#757575"
+                    android:textSize="@dimen/dimen_18sp"
+                    app:paddingStart="@dimen/dimen_8dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/paying_amount"
+                    android:textColor="@color/button_dark"
+                    android:textSize="@dimen/dimen_18sp" />
+
+                <EditText
+                    android:id="@+id/payer_amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/border"
+                    android:elevation="@dimen/dimen_8dp"
+                    android:hint="@string/enter_paying_amount"
+                    android:inputType="number"
+                    android:paddingVertical="@dimen/dimen_12dp"
+                    android:paddingStart="15dp"
+                    android:textColor="@color/black"
+                    android:textColorHint="#757575"
+                    android:textSize="@dimen/dimen_18sp"
+                    app:paddingStart="@dimen/dimen_8dp" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_add_payment_detail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_20dp"
+                android:backgroundTint="@color/button_dark"
+                android:letterSpacing="0.01"
+                android:text="@string/add_payment_amount"
+                android:textColor="@color/white"
+                android:textSize="@dimen/dimen_24sp"
+                app:cornerRadius="@dimen/dimen_8dp"
+                app:strokeColor="@color/black"
+                app:strokeWidth="1dp"
+                tools:ignore="DuplicateSpeakableTextCheck" />
+
+        </LinearLayout>
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="0dp"-->
+<!--            android:layout_weight="1" />-->
+
+<!--        <com.google.android.material.button.MaterialButton-->
+<!--            android:id="@+id/btn_view_service_request"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="center"-->
+<!--            android:layout_marginTop="@dimen/dimen_20dp"-->
+<!--            android:backgroundTint="@color/button_dark"-->
+<!--            android:letterSpacing="0.01"-->
+<!--            android:text="@string/view_service_request"-->
+<!--            android:textColor="@color/white"-->
+<!--            android:textSize="@dimen/dimen_24sp"-->
+<!--            app:cornerRadius="@dimen/dimen_8dp"-->
+<!--            app:strokeColor="@color/black"-->
+<!--            app:strokeWidth="1dp"-->
+<!--            tools:ignore="DuplicateSpeakableTextCheck" />-->
+
+    </LinearLayout>
+
+</ScrollView>

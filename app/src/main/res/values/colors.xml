@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="button_dark">#0d344b</color>
+    <color name="grey">#808183</color>
+    <color name="light_grey">#D3D3D3</color>
+    <color name="dark_grey">#A9A9A9</color>
+    <color name="light_blue_shade">#f1f5f7</color>
+    <color name="app_background">#FFFCD8</color>
+    <color name="notice_cardview">#fff</color>
+    <color name="amenity_cardview">#fff</color>
+    <color name="visitor_cardview">#ffffff</color>
+
+</resources>

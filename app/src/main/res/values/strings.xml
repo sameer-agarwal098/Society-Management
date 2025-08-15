@@ -1,0 +1,102 @@
+<resources>
+    <!--    <string name="app_name">Society Management Admin Panel</string>-->
+    <string name="app_name">Admin Panel</string>
+
+    <string-array name="country_codes">
+        <item>+93, AFGHANISTAN</item>
+        <item>+61, AUSTRALIA</item>
+        <item>+880, BANGLADESH</item>
+        <item>+1, CANADA</item>
+        <item>+44, ENGLAND</item>
+        <item>+91, INDIA</item>
+        <item>+353, IRELAND</item>
+        <item>+264, NAMIBIA</item>
+        <item>+977, NEPAL</item>
+        <item>+31, NETHERLANDS</item>
+        <item>+64, NEW ZEALAND</item>
+        <item>+92, PAKISTAN</item>
+        <item>+675, PAPUA NEW GUINEA</item>
+        <item>+27, SOUTH AFRICA</item>
+        <item>+94, SRI LANKA</item>
+        <item>+971, UNITED ARAB EMIRATES</item>
+        <item>+1, USA</item>
+        <item>+1, WEST INDIES</item>
+        <item>+263 ZIMBABWE</item>
+    </string-array>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Add String Resource for Manage Society Fragment -->
+    <string name="enter_the_society_name">Enter the Society Name</string>
+    <string name="enter_the_society_head_name">Enter the Society Head Name</string>
+    <string name="enter_the_security_head_name">Enter the Security Head Name</string>
+    <string name="enter_the_city">Enter the City</string>
+    <string name="add_society">Add Society</string>
+    <string name="update_society">Update Society</string>
+    <string name="name">Name:</string>
+    <string name="city">City:</string>
+    <string name="security_head_name">Security Name:</string>
+    <string name="society_head_name">Society Head Name:</string>
+    <string name="society_name">Society Name :</string>
+    <string name="add_notice_in_noticeboard">Add Notice in Noticeboard</string>
+    <string name="notice_title">Notice Title</string>
+    <string name="notice_date">Notice Date</string>
+    <string name="enter_the_notice_title">Enter the Notice Title</string>
+    <string name="enter_the_notice_description">Enter the Notice Description</string>
+    <string name="add_notice_detail">Add Notice Detail</string>
+    <string name="add_notice">Add Notice</string>
+    <string name="notice_board">Notice Board</string>
+    <string name="date">Date :</string>
+    <string name="notice_description">Notice Description</string>
+    <string name="update_notice">Update Notice</string>
+    <string name="delete_notice">Delete Notice</string>
+    <string name="notices">Notices</string>
+    <string name="update">Update</string>
+    <string name="update_notice_detail">Update Notice Detail</string>
+    <string name="add_socitey_detail">Add Socitey Detail</string>
+    <string name="society_detail">Society Detail</string>
+    <string name="amenity_name">Amenity Name</string>
+    <string name="amenity_state">Amenity State</string>
+    <string name="amenity_price">Amenity Price</string>
+    <string name="add_amenity">Add Amenity</string>
+    <string name="enter_the_amenity_price">Enter the Amenity Price</string>
+    <string name="enter_the_amenity_state">Enter the Amenity State</string>
+    <string name="enter_the_amenity_name">Enter the Amenity Name</string>
+    <string name="add_amenity_detail">Add Amenity Detail</string>
+    <string name="amenity">Amenity</string>
+    <string name="delete_amenity">Delete Amenity</string>
+    <string name="update_amenity">Update Amenity</string>
+    <string name="price">Price :</string>
+    <string name="state">State :</string>
+    <string name="close">Close</string>
+    <string name="amenities">Amenities</string>
+    <string name="visitor_detail">Visitor Detail</string>
+    <string name="visitors">Visitors</string>
+    <string name="add_visitor_detail">Add Visitor Detail</string>
+    <string name="visitor_name">Visitor Name:</string>
+    <string name="ex_rohit_agarwal">Ex. Rohit Agarwal</string>
+    <string name="visitor_status">Visitor Status:</string>
+    <string name="enter_the_block_no">Enter the Block No.:</string>
+    <string name="block_no">Block No.:</string>
+    <string name="enter_the_flat_no">Enter the Flat No.</string>
+    <string name="visitor_mobile_no">Visitor Mobile No.:</string>
+    <string name="flat_no">Flat No.:</string>
+    <string name="enter_the_mobile_no">Enter the Mobile No.</string>
+    <string name="mobile_no">Mobile No</string>
+    <string name="date_and_time">Date and Time:</string>
+    <string name="log_out">Log Out</string>
+    <string name="visit_date_and_time">Visit Date and Time</string>
+    <string name="manage_society">Manage Society</string>
+    <string name="add_visitors">Add Visitors</string>
+    <string name="visitor_list">Visitor List</string>
+    <string name="hello_admin_please_login_your_account">Hello admin, please login your account</string>
+    <string name="hello_security">Hello security, please login your account</string>
+    <string name="payment_and_services">Add Payment Receipt Details</string>
+    <string name="payer_name">Payer Name</string>
+    <string name="payer_address">Payer Address</string>
+    <string name="paying_amount">Paying Amount</string>
+    <string name="flat_no_block_no">Flat No/Block No</string>
+    <string name="add_payment_amount">Add Payment Amount</string>
+    <string name="view_service_request">View Service Request</string>
+    <string name="enter_paying_amount">Enter paying amount</string>
+
+</resources>

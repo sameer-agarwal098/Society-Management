@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_bg"
+    android:fillViewport="true"
+    android:padding="15dp"
+    android:gravity="center_horizontal"
+    tools:context=".LoginActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_marginTop="50dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="LOGIN"
+                android:textSize="32sp"
+                android:textColor="@color/button_dark"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed"
+                android:letterSpacing="0.05"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:id="@+id/login_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal"
+                android:text="Hello user, please login your account"
+                android:textColor="@color/grey"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mobileNoInputLayout"
+            android:paddingVertical="10dp"
+            android:orientation="vertical"
+            android:layout_marginTop="50dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:weightSum="10"
+                android:orientation="horizontal">
+
+                <Spinner
+                    android:id="@+id/countryCodeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="6.5"
+                    android:paddingVertical="15dp"
+                    android:textColor="@color/grey"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+
+                <EditText
+                    android:id="@+id/phoneNumberEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:paddingVertical="15dp"
+                    android:textColorHint="@color/grey"
+                    android:layout_weight="3.5"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:hint="Enter mobile number"
+                    android:inputType="phone"
+                    tools:ignore="HardcodedText"
+                    android:autofillHints="phone" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/sendCodeBtn"
+                android:text="Login"
+                android:textSize="24sp"
+                android:layout_marginTop="50dp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/button_dark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cornerRadius="8dp"
+                tools:ignore="HardcodedText" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/otpInputLayout"
+            android:visibility="gone"
+            android:paddingVertical="10dp"
+            android:paddingHorizontal="5dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="OTP VERIFICATION"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="5dp"
+                android:textColor="@color/button_dark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:text="Please enter OTP sent to your number"
+                android:gravity="center"
+                android:textColor="@color/grey"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/otpEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textColorHint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginTop="50dp"
+                android:hint="Enter OTP"
+                android:inputType="number"
+                android:maxLength="6"
+                tools:ignore="HardcodedText"
+                android:paddingVertical="15dp"
+                android:layout_weight="3.5"
+                android:textStyle="bold"
+                android:autofillHints="phone" />
+
+<!--            <TextView-->
+<!--                android:id="@+id/timerTextView"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:textColor="@color/grey"-->
+<!--                android:textStyle="bold"-->
+<!--                android:textSize="20sp"/>-->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/verifyOtpBtn"
+                android:text="Verify OTP"
+                android:textSize="22sp"
+                android:layout_marginTop="50dp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/button_dark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cornerRadius="8dp"
+                tools:ignore="HardcodedText" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

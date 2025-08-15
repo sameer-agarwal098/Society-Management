@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/manage_society"
+        android:icon="@drawable/society"
+        android:title="@string/manage_society" />
+    <item
+        android:id="@+id/nav_visitor"
+        android:icon="@drawable/visitor"
+        android:title="@string/visitors" />
+    <item
+        android:id="@+id/nav_payment_and_service"
+        android:icon="@drawable/payment_icon"
+        android:title="Payments" />
+    <item
+        android:id="@+id/notice_board"
+        android:icon="@drawable/noticeboard"
+        android:title="@string/notice_board" />
+    <item
+        android:id="@+id/amenities"
+        android:icon="@drawable/amenities"
+        android:title="@string/amenities" />
+</menu>

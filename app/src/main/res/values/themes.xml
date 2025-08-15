@@ -1,0 +1,29 @@
+<resources>
+    <!-- Base application theme. -->
+    <!--    <style name="Base.Theme.SocietyManagement" parent="Theme.Material3.DayNight.NoActionBar">-->
+    <style name="Base.Theme.SocietyManagementAdminPanel" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/grey</item>
+<!--        <item name="colorPrimaryVariant">@color/dark_grey</item>-->
+<!--        <item name="colorOnPrimary">@color/light_grey</item>-->
+
+<!--        &lt;!&ndash; Secondary brand color. &ndash;&gt;-->
+<!--        <item name="colorSecondary">#304FFE</item>-->
+<!--        <item name="colorSecondaryVariant">#0B59CF</item>-->
+<!--        <item name="colorOnSecondary">#5B6BAf</item>-->
+<!--        <item name="android:statusBarColor">@color/black</item>-->
+    </style>
+
+    <style name="Theme.SocietyManagementAdminPanel" parent="Theme.AppCompat.DayNight.DarkActionBar">
+<!--        &lt;!&ndash; Customize your light theme here. &ndash;&gt;-->
+<!--        <item name="colorPrimary">@color/grey</item>-->
+<!--        <item name="colorPrimaryVariant">@color/dark_grey</item>-->
+<!--        <item name="colorOnPrimary">@color/light_grey</item>-->
+
+        <!-- Secondary brand color. -->
+<!--        <item name="colorSecondary">#87D0E4</item>-->
+<!--        <item name="colorSecondaryVariant">#32D3E7</item>-->
+<!--        <item name="colorOnSecondary">#5B6BAf</item>-->
+<!--        <item name="android:statusBarColor">@color/black</item>-->
+    </style>
+</resources>

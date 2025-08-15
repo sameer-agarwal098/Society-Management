@@ -1,0 +1,23 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+!.idea/codeStyles  # Optional: keep shared code style settings
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# OS generated files
+.DS_Store
+
+# Android specific
+/captures/
+/.externalNativeBuild/
+/cxx/
+
+# Misc
+*.log

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "639206450030",
+    "project_id": "society-management-c7c88",
+    "storage_bucket": "society-management-c7c88.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639206450030:android:6d46caca00ac3d2ab6977f",
+        "android_client_info": {
+          "package_name": "com.example.societymanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOa1fwIOh4SqUQ5gxuw-9AveKaMtsRH4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639206450030:android:2e2e73c102d66053b6977f",
+        "android_client_info": {
+          "package_name": "com.example.societymanagementadminpanel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOa1fwIOh4SqUQ5gxuw-9AveKaMtsRH4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_bg"
+    android:fillViewport="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="10dp"
+    tools:context=".AddVisitorsFragment">
+
+    <LinearLayout
+        android:id="@+id/add_visitor_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_32dp"
+            android:gravity="center_horizontal"
+            android:text="@string/add_visitor_detail"
+            android:textColor="@color/button_dark"
+            android:textSize="@dimen/dimen_24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/visitor_name"
+                android:textColor="@color/button_dark"
+                android:textSize="@dimen/dimen_18sp" />
+
+            <EditText
+                android:id="@+id/visitor_name"
+                android:paddingStart="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name"
+                android:background="@drawable/border"
+                android:elevation="@dimen/dimen_8dp"
+                android:hint="@string/ex_rohit_agarwal"
+                android:inputType="text"
+                android:paddingVertical="@dimen/dimen_12dp"
+                android:textColor="@color/black"
+                android:textColorHint="#757575"
+                android:textSize="@dimen/dimen_18sp"
+                app:paddingStart="@dimen/dimen_8dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/visitor_mobile_no"
+                android:textColor="@color/button_dark"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/visitor_number"
+                android:paddingStart="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/border"
+                android:elevation="@dimen/dimen_8dp"
+                android:hint="@string/enter_the_mobile_no"
+                android:importantForAutofill="no"
+                android:inputType="phone"
+                android:paddingVertical="12dp"
+                android:textColor="@color/black"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                app:paddingStart="@dimen/dimen_8dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/flat_no"
+                android:textColor="@color/button_dark"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/flat_no"
+                android:paddingStart="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/border"
+                android:elevation="@dimen/dimen_8dp"
+                android:hint="@string/enter_the_flat_no"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingVertical="12dp"
+                android:textColor="@color/black"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                app:paddingStart="@dimen/dimen_8dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/block_no"
+                android:textColor="@color/button_dark"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/block_no"
+                android:paddingStart="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/border"
+                android:elevation="@dimen/dimen_8dp"
+                android:hint="@string/enter_the_block_no"
+                android:inputType="text"
+                android:textAllCaps="true"
+                android:paddingVertical="12dp"
+                android:textColor="@color/black"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                app:paddingStart="@dimen/dimen_8dp"
+                tools:ignore="Autofill" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/visitor_status"
+                android:textColor="@color/button_dark"
+                android:textSize="18sp" />
+
+            <Spinner
+                android:id="@+id/visitor_status_Spinner"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="6.5"
+                android:background="@drawable/border"
+                android:elevation="@dimen/dimen_8dp"
+                android:minHeight="48dp"
+                android:paddingVertical="@dimen/dimen_4dp"
+                android:textColor="@color/button_dark"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_add_visitor_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_20dp"
+            android:backgroundTint="@color/button_dark"
+            android:letterSpacing="0.01"
+            android:text="@string/add_visitor_detail"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dimen_24sp"
+            app:cornerRadius="@dimen/dimen_8dp"
+            app:strokeColor="@color/black"
+            app:strokeWidth="1dp"
+            tools:ignore="DuplicateSpeakableTextCheck" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_log_out"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_16dp"
+            android:backgroundTint="@color/button_dark"
+            android:letterSpacing="0.01"
+            android:text="@string/log_out"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dimen_24sp"
+            android:textStyle="bold"
+            app:cornerRadius="@dimen/dimen_8dp"
+            app:strokeColor="@color/black"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+</ScrollView>
